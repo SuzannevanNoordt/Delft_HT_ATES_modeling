@@ -259,6 +259,9 @@ class Kernel(pygimli.Modelling if pygimli else object):
             self.data2emg3d = data2emg3d
             self.model2gimli = model2gimli
             self.model2emg3d = model2emg3d
+            self.test_jvec_1 = np.zeros(np.shape(simulation.data))
+            self.test_jvec_2 = np.zeros(np.shape(data2gimli(simulation.data)))
+            self.test_jtvec = np.zeros(np.shape(model2gimli(simulation.model)))
 
         def cols(self):
             """The number of columns corresponds to the model size."""
@@ -276,11 +279,15 @@ class Kernel(pygimli.Modelling if pygimli else object):
         def mult(self, x):
             """Multiply the Jacobian with a vector, Jm."""
             jvec = self.simulation.jvec(vector=self.model2emg3d(x, jvec=True))
+            # how does the jvec that results here look? complex or real-valued?
+            self.test_jvec_1 = jvec
+            self.test_jvec_2 = self.data2gimli(jvec)
             return self.data2gimli(jvec)
 
         def transMult(self, x):
             """Multiply  Jacobian transposed with a vector, Jᵀd = (dJᵀ)ᵀ."""
             jtvec = self.simulation.jtvec(self.data2emg3d(x))
+            self.test_jtvec = self.model2gimli(jtvec)
             return self.model2gimli(jtvec)
 
         def save(self, *args):
@@ -369,13 +376,12 @@ def _post_step(n, inv):
     # TODO store data and model as gimli vectors; requires region info
     model = inv.fop.simulation.model.copy()
     jacobian = inv.fop.J
-    dataGradient = inv.fop.J.mult(x?)
     model.property_x = inv.fop.model2emg3d(inv.model)
     sim.invinfo[n] = {
         'model': model,
-        'jvec': jvec,
-        'jtvec': jtvec,
-        'jacobian': jacobian,
+        'test_jvec_1': jacobian.test_jvec_1,
+        'test_jvec_2': jacobian.test_jvec_2,
+        'test_jtvec': jacobian.test_jtvec,
         'chi2': inv.inv.chi2(),
         'phi': phi,
         'phi_d': inv.inv.getPhiD(),

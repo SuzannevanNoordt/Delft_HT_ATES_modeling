@@ -1,0 +1,43 @@
+20261214 Notes on WSL installation
+
+opening wsl
+Windows powershell: command "wsl.exe -d Ubuntu"
+Unix user account: suzannevannoor
+
+accessing GSE server
+ssh suzannevannoor@palmyra.citg.tudelft.nl
+
+To open your WSL project in Windows File Explorer, enter: "explorer.exe ." This allows you to see the directory where your files are stored, and check that it is the right system (Windows or WSL).
+To move to the linux folder use "cd /home/suzannevannoor"
+When you then use "explorer.exe ." you can see the path is \\wsl.localhost\Ubuntu\home\suzannevannoor
+
+To view all of your available Linux distributions and their root file systems in Windows File explorer, in the address bar enter: \\wsl$
+- the Linux file system root directory: \\wsl$\<DistroName>\home\<UserName>\Project
+- =the Windows file system root directory: C:\Users\<UserName>\Project or /mnt/c/Users/<UserName>/Project$
+
+Once VS Code is installed and set up, you can open your WSL project with a VS Code remote server by entering: "code ."
+
+Windows terminal
+- You can run multiple shells side-by-side using panes. To open a pane, you can use Alt+Shift++ for a vertical pane or Alt+Shift+- for a horizontal one. You can also use Alt+Shift+D to open a duplicate pane of your focused profile.
+
+To download miniconda, I used the steps by Lucas in https://askubuntu.com/questions/1358221/ubuntu-20-04-temporary-failure-in-name-resolution-for-wired, updating /etc/resolv.conf to include nameserver 1.1.1.1
+
+Enabled auto-activation for conda
+To undo this: conda config --set auto_activate_base false
+Note: You can undo this later by running `conda init --reverse $SHELL`
+
+Environment description
+1. conda install -c gimli pygimli (includes numpy 1.16.6)
+2. conda install -c conda-forge emg3d discretize xarray ipympl h5py tqdm (includes empymod)
+3. conda install ipykernel
+4. conda env export --from-history > pg_clean.yml
+5. copy environment text file to data folder on GSE server "scp pg_clean.yml suzannevannoor@palmyra.citg.tudelt.nl:/palmyra/data/suzannevannoor"
+6. in the palmyra data folder (Putty/Linux terminal), check that the yml file is loaded by using "ls" command
+7. type "conda create --name pg_clean --file pg_clean.yml -c conda-forge -c gimli
+
+Changes made to make it work:
+- downgrade matplotlib to 3.2.2 using downgrade of python to 3.7
+- upgrade empymod
+
+spyder, pyqtwebengine, libpci, libasound2t64, libxcb-cursor0 libxcb-xinerama0 libxkbcommon-x11-0 libxcb-xinput0, libxcb-icccm4, libxcb-keysyms1 libsm6 libice6
+were installed on the WSL ubuntu, so that packages in ubuntu and gse server are not fully aligned anymore
