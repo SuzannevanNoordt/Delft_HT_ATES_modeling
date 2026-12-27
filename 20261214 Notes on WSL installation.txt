@@ -41,3 +41,25 @@ Changes made to make it work:
 
 spyder, pyqtwebengine, libpci, libasound2t64, libxcb-cursor0 libxcb-xinerama0 libxkbcommon-x11-0 libxcb-xinput0, libxcb-icccm4, libxcb-keysyms1 libsm6 libice6
 were installed on the WSL ubuntu, so that packages in ubuntu and gse server are not fully aligned anymore
+
+to get the below to work, I ran "conda install --override-channels -c conda-forge "paramiko<3" to make sure spyder can use the ssh connection
+
+To connect spyder to the gse server the following steps were followed:
+1. install spyder in WSL
+2. use ssh connection to access GSE server
+3. activate conda in my own GSE server directory
+4. go into the pg_clean environment
+5. run "python -m ipykernel"
+6. copy the kernel address: --existing kernel-225284.json
+7. open a second WSL kernel (using Windows terminal)
+8. go to the pg_clean environment
+9. run "jupyter --runtime-dir" and copy the path /home/nfs/suzannevannoor/.local/share/jupyter/runtime
+10. run "exit" to exit the gse server in the second terminal
+11. copy the connection file from the server to WSL by running "scp suzannevannoor@palmyra.citg.tudelft.nl:/home/nfs/suzannevannoor/.local/share/jupyter/runtime/kernel-225284.json ~/"
+12. open spyder
+13. go to 'connect to an existing kernel'
+14. connection file: "home/suzannevannoor/kernel-225284.json" (you can use browse also), enter palmyra host name, own username and own password
+15. click okay
+----this gave an error in the gse server that "[IPKernelApp] ERROR | No such comm target registered: spyder_api"
+
+in the gse server I ran: conda install --dry-run --override-channels -c conda-forge "spyder-kernels>=1.10,<1.11"
