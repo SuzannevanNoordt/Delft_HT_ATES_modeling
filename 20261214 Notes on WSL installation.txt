@@ -63,3 +63,5 @@ To connect spyder to the gse server the following steps were followed:
 ----this gave an error in the gse server that "[IPKernelApp] ERROR | No such comm target registered: spyder_api"
 
 in the gse server I ran: conda install --dry-run --override-channels -c conda-forge "spyder-kernels>=1.10,<1.11"
+
+in the ubuntu terminal where spyder is working I now also downgrade matplotlib to 3.2.2. For this I used --override-channels which avoids the error anaconda keeps giving me. I also had to find the right build using copilot which is compatible with python 3.7 and pygimli

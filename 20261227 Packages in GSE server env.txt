@@ -1,0 +1,192 @@
+20261227 Packages in GSE server environment
+
+(pg_clean) [suzannevannoor@palmyra suzannevannoor]$ conda list
+# packages in environment at /palmyra/data/suzannevannoor/miniconda3/envs/pg_clean:
+#
+# Name                           Version          Build                   Channel
+_libgcc_mutex                    0.1              main
+_openmp_mutex                    5.1              52_gnu
+attrs                            22.1.0           py37h06a4308_0
+backcall                         0.2.0            pyh9f0ad1d_0            conda-forge
+backports                        1.0              pyhd8ed1ab_4            conda-forge
+backports.functools_lru_cache    2.0.0            pyhd8ed1ab_0            conda-forge
+binutils_impl_linux-64           2.44             h78f17ca_3
+binutils_linux-64                2.44             hc03a8fd_3
+blas                             1.0              openblas
+brotli                           1.2.1            h9cc406c_1
+brotli-bin                       1.2.1            h809dd52_1
+bzip2                            1.0.8            h5eee18b_6
+ca-certificates                  2026.11.20       hbd8a1cb_0              conda-forge
+cached-property                  1.5.2            hd8ed1ab_2              conda-forge
+cached_property                  1.5.2            pyha770c72_1            conda-forge
+certifi                          2024.8.30        pyhd8ed1ab_0            conda-forge
+cloudpickle                      2.2.1            pyhd8ed1ab_0            conda-forge
+colorama                         0.4.6            pyhd8ed1ab_0            conda-forge
+comm                             0.2.2            pyhd8ed1ab_0            conda-forge
+cycler                           0.11.0           pyhd3eb1b0_0
+cyrus-sasl                       2.1.28           h9c0eb46_1
+dbus                             1.16.4           h5098361_0
+debugpy                          1.5.1            py37h295c915_0
+decorator                        5.1.1            pyhd8ed1ab_0            conda-forge
+discretize                       0.7.0            py37h6dcda5c_0          conda-forge
+emg3d                            1.8.2            pyhd8ed1ab_0            conda-forge
+empymod                          2.1.0            pyhd8ed1ab_0            conda-forge
+entrypoints                      0.4              py37h06a4308_0
+expat                            2.10.0           h7354ed3_0
+fftw                             3.3.11           hba8e2a3_0
+flit-core                        3.6.0            pyhd3eb1b0_0
+fontconfig                       2.14.1           h4c34cd2_2
+fonttools                        4.25.0           pyhd3eb1b0_0
+freetype                         2.14.3           h93b6a7b_0
+gcc_impl_linux-64                15.2.0           h36674fd_8
+gcc_linux-64                     15.2.0           h1ca4c6b_16
+giflib                           5.2.2            h5eee18b_0
+glib                             2.88.3           h617169b_2
+glib-tools                       2.88.3           h9fad118_2
+gmp                              6.3.0            haace2f4_1
+gst-plugins-base                 1.14.1           h6a678d5_1
+gstreamer                        1.14.1           h5eee18b_1
+gxx_impl_linux-64                15.2.0           h6e002af_8
+gxx_linux-64                     15.2.0           h94d4220_16
+h5py                             3.1.0            nompi_py37h1e651dc_100  conda-forge
+hdf5                             1.10.6           h3ffc7dd_1
+icu                              58.2             he6710b0_3
+importlib-metadata               4.11.3           py37h06a4308_0
+importlib_metadata               4.11.3           hd3eb1b0_0
+iniconfig                        1.1.1            pyhd3eb1b0_0
+ipykernel                        6.15.2           py37h06a4308_0
+ipympl                           0.9.4            pyhd8ed1ab_0            conda-forge
+ipython                          7.33.0           py37h89c1867_0          conda-forge
+ipython_genutils                 0.2.0            pyhd8ed1ab_1            conda-forge
+ipywidgets                       8.1.5            pyhd8ed1ab_0            conda-forge
+jedi                             0.19.1           pyhd8ed1ab_0            conda-forge
+jpeg                             9f               he7e78df_1
+jupyter_client                   7.4.9            py37h06a4308_0
+jupyter_core                     4.11.2           py37h06a4308_0
+jupyterlab_widgets               3.0.13           pyhd8ed1ab_0            conda-forge
+kernel-headers_linux-64          4.18.0           h3108a97_2
+kiwisolver                       1.4.4            py37h6a678d5_0
+krb5                             1.20.1           h568e23c_1
+lcms2                            2.16             hb9589c4_0
+ld_impl_linux-64                 2.44             h9e0c5a2_3
+lerc                             4.1.0            h912f75b_2
+libboost                         1.67.0           h46d08c1_4
+libbrotlicommon                  1.2.1            hd9d9df0_1
+libbrotlidec                     1.2.1            h00a96f0_1
+libbrotlienc                     1.2.1            h32027a1_1
+libclang                         14.0.6           default_hc6dbbc7_2
+libclang13                       14.0.6           default_he11475f_2
+libcups                          2.4.2            ha637b67_0
+libdeflate                       1.22             h5eee18b_0
+libedit                          3.1.20230828     h5eee18b_0
+libevent                         2.1.12           h8f2d780_0
+libexpat                         2.10.0           h7354ed3_0
+libffi                           3.4.8            h06d3fd0_3
+libgcc                           15.2.0           h69a1729_8
+libgcc-devel_linux-64            15.2.0           hcb64138_108
+libgcc-ng                        15.2.0           h166f726_8
+libgfortran                      15.2.0           h166f726_8
+libgfortran-ng                   15.2.0           h166f726_8
+libgfortran5                     15.2.0           hc633d37_8
+libglib                          2.88.3           h722c6ac_2
+libgomp                          15.2.0           h4751f2c_8
+libiconv                         1.18             h75a1612_0
+libllvm10                        10.0.1           hbcb73fb_5
+libllvm14                        14.0.6           hecde1de_4
+libopenblas                      0.3.34           hf7dbefb_0
+libpng                           1.6.56           h22898a0_0
+libpq                            12.15            h37d81fd_1
+libsanitizer                     15.2.0           h56912e6_8
+libsodium                        1.0.21           h83fc4cd_1
+libstdcxx                        15.2.0           h39759b7_8
+libstdcxx-devel_linux-64         15.2.0           hcb64138_108
+libstdcxx-ng                     15.2.0           hc03a8fd_8
+libtiff                          4.5.1            hffd6297_1
+libuuid                          1.41.5           h5eee18b_0
+libwebp                          1.2.4            h11a3e52_1
+libwebp-base                     1.2.4            h5eee18b_1
+libxcb                           1.17.0           h9b100fa_0
+libxkbcommon                     1.0.1            h5eee18b_1
+libxml2                          2.10.4           hcbfbd50_0
+libxslt                          1.1.37           h2085143_0
+libzlib                          1.3.2            h47b2149_0
+llvmlite                         0.34.0           py37h269e1b5_4
+lz4-c                            1.9.4            h7354ed3_5
+matplotlib                       3.2.2            0
+matplotlib-base                  3.2.2            py37hef1b27d_0
+matplotlib-inline                0.1.7            pyhd8ed1ab_0            conda-forge
+mpfr                             4.2.1            hcba2a6a_1
+munkres                          1.1.4            py_0
+mysql                            5.7.24           he378463_2
+ncurses                          6.6              hfaaeb4e_0
+nest-asyncio                     1.5.6            py37h06a4308_0
+nomkl                            3.0              0
+nspr                             4.39             h6e5897e_0
+nss                              3.132            h544e506_0
+numba                            0.51.2           py37h9fdb41a_0          conda-forge
+numpy                            1.16.6           py37h0708ffd_4
+numpy-base                       1.16.6           py37ha8aedfd_4
+openblas                         0.3.34           h5426c36_0
+openblas-devel                   0.3.34           h87d91df_0
+openssl                          1.1.1w           h7f8727e_0
+packaging                        22.0             py37h06a4308_0
+pandas                           1.2.4            py37ha9443f7_0
+parso                            0.8.4            pyhd8ed1ab_0            conda-forge
+pcre2                            10.49            h9438ae6_0
+pexpect                          4.9.0            pyhd8ed1ab_0            conda-forge
+pickleshare                      0.7.5            py_1003                 conda-forge
+pillow                           9.4.0            py37h6a678d5_0
+pip                              22.3.1           py37h06a4308_0
+pluggy                           1.0.0            py37h06a4308_1
+ply                              3.11             py37_0
+prompt-toolkit                   3.0.48           pyha770c72_0            conda-forge
+psutil                           5.9.0            py37h5eee18b_0
+pthread-stubs                    0.3              h47b2149_2
+ptyprocess                       0.7.0            pyhd3deb0d_0            conda-forge
+py                               1.11.0           pyhd3eb1b0_0
+py-boost                         1.67.0           py37h04863e7_4
+pygments                         2.17.2           pyhd8ed1ab_0            conda-forge
+pyparsing                        3.0.9            py37h06a4308_0
+pyqt                             5.15.7           py37h6a678d5_1
+pyqt5-sip                        12.11.0          py37h6a678d5_1
+pytest                           7.1.2            py37h06a4308_0
+python                           3.7.16           h7a1cb2a_0
+python-dateutil                  2.8.2            pyhd3eb1b0_0
+python_abi                       3.7              2_cp37m                 conda-forge
+pytz                             2024.2           pyhd8ed1ab_0            conda-forge
+pyzmq                            23.2.0           py37h6a678d5_0
+qt-main                          5.15.2           h5b8104b_9
+qt-webengine                     5.15.9           h9ab4d14_7
+qtwebkit                         5.212            h3fafdc1_5
+readline                         8.3              hc2a1206_0
+scipy                            1.7.3            py37hf838250_2
+setuptools                       65.6.3           py37h06a4308_0
+sip                              6.6.2            py37h6a678d5_0
+six                              1.16.0           pyhd3eb1b0_1
+spyder-kernels                   1.10.2           py37h89c1867_0          conda-forge
+sqlite                           3.54.1           h795bf6d_0
+suitesparse                      7.8.3            h95b658b_2
+sysroot_linux-64                 2.28             h3108a97_2
+tbb                              2022.0.0         hdb19cb5_0
+tk                               8.6.15           h54e0aa7_0
+toml                             0.10.2           pyhd3eb1b0_1
+tomli                            2.0.1            py37h06a4308_0
+tornado                          6.2              py37h5eee18b_0
+tqdm                             4.67.1           pyhd8ed1ab_0            conda-forge
+traitlets                        5.9.0            pyhd8ed1ab_0            conda-forge
+typing_extensions                4.4.0            py37h06a4308_0
+tzdata                           2026c            he532380_0
+wcwidth                          0.2.10           pyhd8ed1ab_0            conda-forge
+wheel                            0.38.4           py37h06a4308_0
+widgetsnbextension               4.0.13           pyhd8ed1ab_0            conda-forge
+wurlitzer                        3.1.1            pyhd8ed1ab_0            conda-forge
+xarray                           0.15.0           py_0                    conda-forge
+xorg-libx11                      1.8.14           h65de747_0
+xorg-libxau                      1.0.12           h9b100fa_0
+xorg-libxdmcp                    1.1.5            h9b100fa_0
+xorg-xorgproto                   2025.1           h47b2149_0
+xz                               5.8.4            h140a991_0
+zeromq                           4.3.5            hf801bfb_3
+zipp                             3.11.0           py37h06a4308_0
+zlib                             1.3.2            h47b2149_0
+zstd                             1.5.7            h11fc155_0
